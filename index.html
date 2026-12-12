@@ -4,33 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101827">
-  <meta name="description" content="TROOV — Trouve facilement un professionnel près de chez toi.">
-  <title>TROOV — Trouve le bon pro près de chez toi</title>
+  <meta name="description" content="TROOV facilite la recherche de services de proximité à Grenoble : réparation de trottinettes et vélos électriques, dépannage informatique, lavage auto, bricolage et livraison.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ayubdjazouli-code.github.io/troov/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="TROOV">
+  <meta property="og:title" content="TROOV — Trouve un professionnel près de chez toi">
+  <meta property="og:description" content="Réparation, dépannage, bricolage, livraison… Découvre les services de proximité à Grenoble avec TROOV.">
+  <meta property="og:url" content="https://ayubdjazouli-code.github.io/troov/">
+  <meta name="twitter:card" content="summary">
+  <title>TROOV — Services et professionnels de proximité à Grenoble</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "TROOV",
+    "url": "https://ayubdjazouli-code.github.io/troov/",
+    "inLanguage": "fr-FR",
+    "description": "Plateforme de mise en relation locale pour trouver des services de proximité à Grenoble."
+  }
+  </script>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#" aria-label="TROOV accueil"><span class="brand-mark">T</span>TROOV<span class="brand-dot">.</span></a>
-    <nav><a href="#services">Services</a><a href="#comment">Comment ça marche</a></nav>
+    <nav aria-label="Navigation principale"><a href="#services">Services</a><a href="#comment">Comment ça marche</a><a href="#faq">Questions</a></nav>
     <a class="pro-link" href="#pro">Espace professionnel <span>↗</span></a>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="live-dot"></span> LES BONS SERVICES, TOUT PRÈS DE TOI</div>
+        <div class="eyebrow"><span class="live-dot"></span> LES SERVICES DE PROXIMITÉ À GRENOBLE</div>
         <h1>Un coup de main ?<br><span>TROOV le bon pro.</span></h1>
-        <p>Réparation, dépannage, livraison… Trouve facilement quelqu’un près de chez toi pour t’aider.</p>
+        <p>Besoin d'une réparation, d'un dépannage ou d'un service près de chez toi ? TROOV prépare la mise en relation avec les professionnels locaux.</p>
         <form class="search-panel" id="search-form">
           <label><span>De quoi as-tu besoin ?</span><input id="service-input" type="search" placeholder="Ex. réparation de trottinette" required></label>
           <label class="city-field"><span>Où ?</span><input id="city-input" type="text" value="Grenoble" placeholder="Ville" required></label>
           <button type="submit">Rechercher <span>→</span></button>
         </form>
-        <div class="popular"><span>Populaire :</span><button data-search="Réparation trottinette">Trottinette</button><button data-search="Dépannage informatique">Informatique</button><button data-search="Lavage auto">Lavage auto</button></div>
+        <p class="search-feedback" id="search-feedback" role="status" aria-live="polite"></p>
+        <div class="popular"><span>Populaire :</span><button type="button" data-search="Réparation trottinette">Trottinette</button><button type="button" data-search="Dépannage informatique">Informatique</button><button type="button" data-search="Lavage auto">Lavage auto</button></div>
       </div>
       <div class="hero-art" aria-label="Illustration de services de proximité">
         <div class="art-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="main-tile"><div class="tile-icon">🛠️</div><strong>Le bon service.</strong><span>Au bon endroit.</span><div class="tile-bottom"><span class="avatar-stack"><i>👨🏽</i><i>👩🏻</i><i>👨🏻</i></span><small>Des pros près de toi</small></div></div>
+        <div class="main-tile"><div class="tile-icon">🛠️</div><strong>Le bon service.</strong><span>Au bon endroit.</span><div class="tile-bottom"><span class="avatar-stack"><i>👨🏽</i><i>👩🏻</i><i>👨🏻</i></span><small>Un réseau local en construction</small></div></div>
         <div class="float-card card-one"><span>⚡</span><div><b>Réparation</b><small>Trottinettes & vélos</small></div></div>
         <div class="float-card card-two"><span>💻</span><div><b>Informatique</b><small>Aide & dépannage</small></div></div>
         <div class="float-card card-three"><span>🚗</span><div><b>Services auto</b><small>À proximité</small></div></div>
@@ -38,22 +59,31 @@
     </section>
 
     <section class="services section" id="services">
-      <div class="section-heading"><div><div class="eyebrow">TROUVE TON SERVICE</div><h2>De quoi as-tu besoin ?</h2></div><p>Choisis une catégorie pour commencer.</p></div>
+      <div class="section-heading"><div><div class="eyebrow">TROUVE TON SERVICE</div><h2>De quoi as-tu besoin ?</h2></div><p>Choisis une catégorie pour préparer ta recherche.</p></div>
       <div class="category-grid">
-        <button class="category" data-search="Réparation trottinette et vélo électrique"><span class="category-icon purple">⚡</span><b>Trottinettes & vélos</b><small>Réparation, entretien</small><span class="category-arrow">↗</span></button>
-        <button class="category" data-search="Dépannage informatique"><span class="category-icon blue">💻</span><b>Informatique</b><small>Installation, dépannage</small><span class="category-arrow">↗</span></button>
-        <button class="category" data-search="Lavage et nettoyage voiture"><span class="category-icon orange">🚗</span><b>Auto</b><small>Lavage, nettoyage</small><span class="category-arrow">↗</span></button>
-        <button class="category" data-search="Bricolage et petits travaux"><span class="category-icon green">🔧</span><b>Bricolage</b><small>Montage, petits travaux</small><span class="category-arrow">↗</span></button>
-        <button class="category" data-search="Livraison et courses"><span class="category-icon yellow">📦</span><b>Livraison</b><small>Courses, petits colis</small><span class="category-arrow">↗</span></button>
-        <button class="category" data-search="Aide à domicile"><span class="category-icon pink">🏠</span><b>Aide à domicile</b><small>Services du quotidien</small><span class="category-arrow">↗</span></button>
+        <button type="button" class="category" data-search="Réparation trottinette et vélo électrique"><span class="category-icon purple">⚡</span><b>Trottinettes & vélos</b><small>Réparation, entretien</small><span class="category-arrow">↗</span></button>
+        <button type="button" class="category" data-search="Dépannage informatique"><span class="category-icon blue">💻</span><b>Informatique</b><small>Installation, dépannage</small><span class="category-arrow">↗</span></button>
+        <button type="button" class="category" data-search="Lavage et nettoyage voiture"><span class="category-icon orange">🚗</span><b>Auto</b><small>Lavage, nettoyage</small><span class="category-arrow">↗</span></button>
+        <button type="button" class="category" data-search="Bricolage et petits travaux"><span class="category-icon green">🔧</span><b>Bricolage</b><small>Montage, petits travaux</small><span class="category-arrow">↗</span></button>
+        <button type="button" class="category" data-search="Livraison et courses"><span class="category-icon yellow">📦</span><b>Livraison</b><small>Courses, petits colis</small><span class="category-arrow">↗</span></button>
+        <button type="button" class="category" data-search="Aide à domicile"><span class="category-icon pink">🏠</span><b>Aide à domicile</b><small>Services du quotidien</small><span class="category-arrow">↗</span></button>
       </div>
     </section>
 
-    <section class="how section" id="comment"><div class="how-copy"><div class="eyebrow">SIMPLE ET RAPIDE</div><h2>Un service en<br>quelques étapes.</h2><p>TROOV facilite la mise en relation entre les personnes qui ont besoin d'un service et les professionnels du coin.</p></div><div class="steps"><div class="step"><span>01</span><div><b>Recherche ton service</b><p>Indique ce que tu cherches et ta ville.</p></div></div><div class="step"><span>02</span><div><b>Découvre les professionnels</b><p>Compare leurs profils, leurs prestations et leurs tarifs.</p></div></div><div class="step"><span>03</span><div><b>Prends contact</b><p>Échange directement avec le professionnel pour organiser le service.</p></div></div></div></section>
+    <section class="how section" id="comment"><div class="how-copy"><div class="eyebrow">SIMPLE ET RAPIDE</div><h2>Un service en<br>quelques étapes.</h2><p>TROOV a pour objectif de faciliter la mise en relation entre les personnes qui recherchent un service et les professionnels locaux.</p></div><div class="steps"><div class="step"><span>01</span><div><b>Recherche ton service</b><p>Indique ce que tu cherches et ta ville.</p></div></div><div class="step"><span>02</span><div><b>Découvre les professionnels</b><p>Les profils et les prestations seront affichés lorsqu'ils seront disponibles sur TROOV.</p></div></div><div class="step"><span>03</span><div><b>Prends contact</b><p>La prise de contact sera proposée depuis les profils professionnels.</p></div></div></div></section>
 
-    <section class="pro-banner" id="pro"><div><div class="eyebrow">TU PROPOSES DES SERVICES ?</div><h2>Fais découvrir ton savoir-faire.</h2><p>Prépare ton profil professionnel et présente tes prestations aux personnes près de chez toi.</p></div><a href="mailto:contact@troov.fr?subject=Rejoindre%20TROOV">Rejoindre TROOV <span>→</span></a></section>
+    <section class="pro-banner" id="pro"><div><div class="eyebrow">TU PROPOSES DES SERVICES ?</div><h2>Fais découvrir ton savoir-faire.</h2><p>TROOV construit son réseau de professionnels à Grenoble. Les inscriptions professionnelles seront ouvertes prochainement.</p></div><a href="mailto:contact@troov.fr?subject=Rejoindre%20TROOV">Manifester mon intérêt <span>→</span></a></section>
+
+    <section class="faq section" id="faq">
+      <div class="eyebrow">QUESTIONS FRÉQUENTES</div>
+      <h2>À propos de TROOV</h2>
+      <details><summary>TROOV est-il déjà disponible à Grenoble ?</summary><p>Le site vitrine est en ligne et le lancement du réseau local est en préparation. Les annonces et profils professionnels ne sont pas encore ouverts à la recherche.</p></details>
+      <details><summary>Quels services seront proposés ?</summary><p>Les catégories prévues comprennent la réparation de trottinettes et vélos électriques, l'informatique, le lavage auto, le bricolage, la livraison et l'aide à domicile.</p></details>
+      <details><summary>Comment rejoindre TROOV en tant que professionnel ?</summary><p>Tu peux manifester ton intérêt par e-mail. L'ouverture des profils professionnels sera annoncée lorsque le service sera prêt.</p></details>
+      <details><summary>Comment TROOV protège-t-il les utilisateurs ?</summary><p>Les fonctionnalités de compte, de contact et de modération doivent être mises en place avant l'ouverture complète du service. Évite de transmettre des données personnelles sensibles tant que ces fonctions ne sont pas disponibles.</p></details>
+    </section>
   </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">T</span>TROOV<span class="brand-dot">.</span></a><span>La proximité, ça change tout.</span><small>© 2026 TROOV</small></footer>
-  <script src="app.js"></script>
+  <footer><a class="brand" href="#"><span class="brand-mark">T</span>TROOV<span class="brand-dot">.</span></a><span>La proximité, ça change tout.</span><small>© 2026 TROOV</small><a href="mailto:contact@troov.fr">Contact</a></footer>
+  <script src="app.js" defer></script>
 </body>
 </html>
